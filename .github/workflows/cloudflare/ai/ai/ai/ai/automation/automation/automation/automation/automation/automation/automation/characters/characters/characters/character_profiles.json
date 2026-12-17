@@ -1,0 +1,22 @@
+{
+  "farha": {
+    "name": "Farha",
+    "age": "",
+    "face_design": "",
+    "hair_style": "",
+    "clothing_style": "",
+    "personality": "",
+    "speech_style": "",
+    "reference_images": []
+  },
+  "farha_mother": {
+    "name": "Farha's Mother",
+    "age": "",
+    "face_design": "",
+    "hair_style": "",
+    "clothing_style": "",
+    "personality": "",
+    "speech_style": "",
+    "reference_images": []
+  }
+}
